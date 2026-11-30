@@ -169,9 +169,9 @@ function App() {
 
   useEffect(() => {
     Promise.all([
-      fetch('/question-banks/unidad1.json').then((response) => response.json()),
-      fetch('/question-banks/unidad2.json').then((response) => response.json()),
-      fetch('/question-banks/unidad3.json').then((response) => response.json()),
+      fetch(`${import.meta.env.BASE_URL}question-banks/unidad1.json`).then((response) => response.json()),
+      fetch(`${import.meta.env.BASE_URL}question-banks/unidad2.json`).then((response) => response.json()),
+      fetch(`${import.meta.env.BASE_URL}question-banks/unidad3.json`).then((response) => response.json()),
     ]).then(([unit1, unit2, unit3]) => {
       setQuestionBanks({ 1: unit1, 2: unit2, 3: unit3 })
     }).catch(() => setQuestionBanks({}))
@@ -465,7 +465,7 @@ function App() {
     return (
       <main className={welcomeAuthOpen ? 'welcome-screen' : 'welcome-screen welcome-start'}>
         <section className="welcome-brand">
-          <img className="welcome-logo" src="/hi-code-logo.png" alt="Logo HI-CODE" />
+          <img className="welcome-logo" src={`${import.meta.env.BASE_URL}hi-code-logo.png`} alt="Logo HI-CODE" />
           <p>APRENDE PROGRAMANDO</p>
           <h1>HI-CODE</h1>
           <h2>Ahora vamos a aprender</h2>
@@ -515,7 +515,7 @@ function App() {
     <div className="app-shell">
       <aside className="sidebar">
         <button className="brand" onClick={() => setTab('learn')} aria-label="Ir a aprender">
-          <img className="brand-mark" src="/hi-code-logo.png" alt="" />
+          <img className="brand-mark" src={`${import.meta.env.BASE_URL}hi-code-logo.png`} alt="" />
           <span>HI-CODE</span>
         </button>
 
@@ -568,7 +568,7 @@ function App() {
             <div className="home-dashboard">
               <div className="home-main-column">
                 <section className="home-hero">
-                  <img src="/hi-code-logo.png" alt="HI-CODE" />
+                  <img src={`${import.meta.env.BASE_URL}hi-code-logo.png`} alt="HI-CODE" />
                   <div><p className="eyebrow">Unidad {lessons[Math.min(completedLevels - 1, lessons.length - 1)].unit} · Nivel {lessons[Math.min(completedLevels - 1, lessons.length - 1)].unitLevel}</p><h1>HI-CODE</h1><p>Ahora vamos a aprender</p><button onClick={() => setTab('learn')}>EMPEZAR A APRENDER</button><div className="home-unit-progress"><span>Unidad actual</span><strong>{(() => { const unit = lessons[Math.min(completedLevels - 1, lessons.length - 1)].unit; const unitTotal = unitDefinitions[unit - 1].count; const unitCompleted = unit === 1 ? Math.min(completedLevels, 15) : unit === 2 ? Math.max(completedLevels - 15, 0) : Math.max(completedLevels - 35, 0); return `${unitCompleted}/${unitTotal}` })()}</strong><div><span style={{ width: `${(() => { const unit = lessons[Math.min(completedLevels - 1, lessons.length - 1)].unit; const unitTotal = unitDefinitions[unit - 1].count; const unitCompleted = unit === 1 ? Math.min(completedLevels, 15) : unit === 2 ? Math.max(completedLevels - 15, 0) : Math.max(completedLevels - 35, 0); return (unitCompleted / unitTotal) * 100 })()}%` }} /></div></div></div>
                 </section>
 
@@ -588,7 +588,7 @@ function App() {
               <aside className="home-side-column">
                 <section className="inventory-card"><h3>Tu inventario activo</h3><div><span className="inv-heart">♥</span><strong>Vidas actuales</strong><b>{lives}/5</b></div><div><span className="inv-clock">◷</span><strong>Tiempo restante</strong><b>{formatTime(timeLeft)}</b></div><div><span className="inv-shield">◆</span><strong>Protección racha</strong><b>{streakShieldUntil > Date.now() ? 'Activa' : 'Inactiva'}</b></div><div><span className="inv-theme">●</span><strong>Tema actual</strong><b>{darkTheme ? 'Oscuro' : 'Claro'}</b></div></section>
                 <section className="diamonds-card"><h3>◆ &nbsp; Cómo ganar diamantes</h3><p>Completa una lección</p><p>Mantén tu racha</p><button onClick={() => setTab('store')}>Ir a la tienda</button></section>
-                <section className="home-mascot-card"><img src="/hi-code-mascot.png" alt="Mascota HI-CODE" /><div><strong>{streakActive ? `¡Felicidades! ${streak} ${streak === 1 ? 'día' : 'días'}` : 'Racha en riesgo'}</strong><p>{streakActive ? 'Tu racha aumentó' : 'Meta diaria'}</p><small>{streakActive ? 'Continúa aprendiendo hoy' : 'Completa una lección'}</small></div></section>
+                <section className="home-mascot-card"><img src={`${import.meta.env.BASE_URL}hi-code-mascot.png`} alt="Mascota HI-CODE" /><div><strong>{streakActive ? `¡Felicidades! ${streak} ${streak === 1 ? 'día' : 'días'}` : 'Racha en riesgo'}</strong><p>{streakActive ? 'Tu racha aumentó' : 'Meta diaria'}</p><small>{streakActive ? 'Continúa aprendiendo hoy' : 'Completa una lección'}</small></div></section>
               </aside>
             </div>
           </section>
@@ -677,7 +677,7 @@ function App() {
                   <div className="streak-total"><span>🔥</span><strong>{streak} días seguidos</strong></div>
                   <div className="streak-rules"><small>Se pierde después de 24 h sin completar un nivel.</small><small>Se reinicia la meta diaria a medianoche. El escudo protege la racha por 24 h.</small></div>
                   <div className={`streak-mascot ${streakActive ? 'active' : 'inactive'}`} aria-label="Mascota de racha: Codi">
-                    <img className="mascot-image" src="/hi-code-mascot.png" alt="Mascota oso Codi con camiseta hi-code" />
+                    <img className="mascot-image" src={`${import.meta.env.BASE_URL}hi-code-mascot.png`} alt="Mascota oso Codi con camiseta hi-code" />
                     <div className="mascot-speech">{streakActive ? `¡Felicidades! ${streak} ${streak === 1 ? 'día' : 'días'}` : 'Racha en riesgo'}</div>
                   </div>
                 </div>
@@ -701,9 +701,9 @@ function App() {
 
             <div className="theory-grid">
               {[
-                { name: 'Unidad 1', title: 'Programación en general', detail: 'Fundamentos, lógica, variables y condicionales.', file: '/theory/teoria_unidad1.pdf', icon: '01' },
-                { name: 'Unidad 2', title: 'PSeInt', detail: 'Algoritmos, bucles, arreglos y proyectos en pseudocódigo.', file: '/theory/teoria_unidad2.pdf', icon: '02' },
-                { name: 'Unidad 3', title: 'Visual Basic', detail: 'Controles, eventos, formularios y aplicaciones Windows.', file: '/theory/teoria_unidad3.pdf', icon: '03' },
+                { name: 'Unidad 1', title: 'Programación en general', detail: 'Fundamentos, lógica, variables y condicionales.', file: `${import.meta.env.BASE_URL}theory/teoria_unidad1.pdf`, icon: '01' },
+                { name: 'Unidad 2', title: 'PSeInt', detail: 'Algoritmos, bucles, arreglos y proyectos en pseudocódigo.', file: `${import.meta.env.BASE_URL}theory/teoria_unidad2.pdf`, icon: '02' },
+                { name: 'Unidad 3', title: 'Visual Basic', detail: 'Controles, eventos, formularios y aplicaciones Windows.', file: `${import.meta.env.BASE_URL}theory/teoria_unidad3.pdf`, icon: '03' },
               ].filter((theory) => `${theory.name} ${theory.title}`.toLowerCase().includes(theorySearch.toLowerCase())).map((theory) => (
                 <article className="theory-card" key={theory.name}>
                   <div className={`theory-card-cover cover-${theory.icon}`}><span>{theory.icon}</span><strong>{theory.title}</strong></div>
@@ -751,7 +751,7 @@ function App() {
         {tab === 'about' && (
           <section className="about-page">
             <header className="about-header">
-              <div className="about-brand"><img src="/hi-code-logo.png" alt="Logo HI-CODE" /><div><p className="eyebrow">Conoce HI-CODE</p><h1>Nosotros</h1></div></div>
+              <div className="about-brand"><img src={`${import.meta.env.BASE_URL}hi-code-logo.png`} alt="Logo HI-CODE" /><div><p className="eyebrow">Conoce HI-CODE</p><h1>Nosotros</h1></div></div>
               <p>HI-CODE es una aplicación educativa para aprender a programar desde 0, combina lecciones breves de 10 minutos diarios, manuales prácticos y juegos educativos para fortalecer la constancia.</p>
             </header>
 
