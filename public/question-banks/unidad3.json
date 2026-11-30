@@ -1,0 +1,990 @@
+[
+  {
+    "nivel": 1,
+    "numero": 1,
+    "tipo": "MARCAR",
+    "enunciado": "¿Qué es Visual Basic .NET?",
+    "opciones": [
+      "a) un lenguaje de programación para crear aplicaciones",
+      "b) un navegador de internet",
+      "c) una hoja de cálculo"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 1,
+    "numero": 2,
+    "tipo": "COMPLETAR",
+    "enunciado": "La ventana donde cambias las características de un control (nombre, texto, color) se llama ventana de ______.",
+    "respuestaCorrecta": "Propiedades"
+  },
+  {
+    "nivel": 1,
+    "numero": 3,
+    "tipo": "MARCAR",
+    "enunciado": "¿Qué tecla inicia la ejecución del programa en Visual Studio?",
+    "opciones": [
+      "a) F5",
+      "b) F1",
+      "c) F12"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 1,
+    "numero": 4,
+    "tipo": "COMPLETAR",
+    "enunciado": "El panel que muestra los archivos de tu proyecto se llama Explorador de ______.",
+    "respuestaCorrecta": "soluciones"
+  },
+  {
+    "nivel": 1,
+    "numero": 5,
+    "tipo": "ESCRIBIR",
+    "enunciado": "Explica qué es un formulario (Form) en una aplicación de Windows Forms.",
+    "respuestaCorrecta": "Ejemplo: es la ventana de la aplicación donde se colocan los controles (botones, etiquetas, cuadros de texto) con los que interactúa el usuario."
+  },
+  {
+    "nivel": 2,
+    "numero": 1,
+    "tipo": "MARCAR",
+    "enunciado": "¿Qué control se usa para mostrar un texto que el usuario no puede editar?",
+    "opciones": [
+      "a) Label",
+      "b) TextBox",
+      "c) Button"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 2,
+    "numero": 2,
+    "tipo": "COMPLETAR",
+    "enunciado": "El control ______ permite que el usuario escriba datos.",
+    "respuestaCorrecta": "TextBox"
+  },
+  {
+    "nivel": 2,
+    "numero": 3,
+    "tipo": "MARCAR",
+    "enunciado": "¿Qué propiedad cambia el texto que muestra un botón?",
+    "opciones": [
+      "a) Text",
+      "b) Name",
+      "c) Size"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 2,
+    "numero": 4,
+    "tipo": "COMPLETAR",
+    "enunciado": "La propiedad ______ es el nombre con el que se identifica un control en el código (por ejemplo, btnSumar).",
+    "respuestaCorrecta": "Name"
+  },
+  {
+    "nivel": 2,
+    "numero": 5,
+    "tipo": "ESCRIBIR",
+    "enunciado": "Escribe el código que cambie el texto de Label1 a \"Hola\".",
+    "respuestaCorrecta": "Label1.Text = \"Hola\""
+  },
+  {
+    "nivel": 3,
+    "numero": 1,
+    "tipo": "MARCAR",
+    "enunciado": "Un evento es:",
+    "opciones": [
+      "a) una acción del usuario (como hacer clic) a la que el programa responde",
+      "b) un tipo de variable",
+      "c) un error del programa"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 3,
+    "numero": 2,
+    "tipo": "COMPLETAR",
+    "enunciado": "El evento más usado de un botón es ______.",
+    "respuestaCorrecta": "Click"
+  },
+  {
+    "nivel": 3,
+    "numero": 3,
+    "tipo": "MARCAR",
+    "enunciado": "¿Cómo se abre el código del evento Click de un botón?",
+    "opciones": [
+      "a) con doble clic sobre el botón en el diseñador",
+      "b) cerrando el proyecto",
+      "c) borrando el formulario"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 3,
+    "numero": 4,
+    "tipo": "COMPLETAR",
+    "enunciado": "El código que se ejecuta al hacer clic se escribe dentro de un procedimiento ______ ... End Sub.",
+    "respuestaCorrecta": "Sub"
+  },
+  {
+    "nivel": 3,
+    "numero": 5,
+    "tipo": "ESCRIBIR",
+    "enunciado": "Escribe el evento Click del botón Button1 que muestre \"Hola\" en Label1.",
+    "respuestaCorrecta": "Private Sub Button1_Click(sender As Object, e As EventArgs) Handles Button1.Click\n    Label1.Text = \"Hola\"\nEnd Sub"
+  },
+  {
+    "nivel": 4,
+    "numero": 1,
+    "tipo": "MARCAR",
+    "enunciado": "¿Qué palabra se usa para declarar una variable en Visual Basic?",
+    "opciones": [
+      "a) Dim",
+      "b) Definir",
+      "c) Var"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 4,
+    "numero": 2,
+    "tipo": "COMPLETAR",
+    "enunciado": "Dim edad As ______ (número entero).",
+    "respuestaCorrecta": "Integer"
+  },
+  {
+    "nivel": 4,
+    "numero": 3,
+    "tipo": "MARCAR",
+    "enunciado": "¿Qué tipo usarías para guardar el precio 12.50?",
+    "opciones": [
+      "a) Integer",
+      "b) Double",
+      "c) Boolean"
+    ],
+    "respuestaCorrecta": "b"
+  },
+  {
+    "nivel": 4,
+    "numero": 4,
+    "tipo": "COMPLETAR",
+    "enunciado": "El tipo ______ guarda texto, como un nombre.",
+    "respuestaCorrecta": "String"
+  },
+  {
+    "nivel": 4,
+    "numero": 5,
+    "tipo": "ESCRIBIR",
+    "enunciado": "Declara una variable nota de tipo Double y una variable activo de tipo Boolean.",
+    "respuestaCorrecta": "Dim nota As Double\nDim activo As Boolean"
+  },
+  {
+    "nivel": 5,
+    "numero": 1,
+    "tipo": "MARCAR",
+    "enunciado": "¿Qué propiedad del TextBox contiene lo que escribió el usuario?",
+    "opciones": [
+      "a) Text",
+      "b) Name",
+      "c) Value"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 5,
+    "numero": 2,
+    "tipo": "COMPLETAR",
+    "enunciado": "TextBox1.______ = \"\" deja el cuadro de texto vacío.",
+    "respuestaCorrecta": "Text"
+  },
+  {
+    "nivel": 5,
+    "numero": 3,
+    "tipo": "MARCAR",
+    "enunciado": "Lo que se lee de un TextBox siempre es de tipo:",
+    "opciones": [
+      "a) String (texto)",
+      "b) Integer",
+      "c) Double"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 5,
+    "numero": 4,
+    "tipo": "COMPLETAR",
+    "enunciado": "Para guardar el contenido de TextBox1 en la variable nombre se escribe nombre = TextBox1.______",
+    "respuestaCorrecta": "Text"
+  },
+  {
+    "nivel": 5,
+    "numero": 5,
+    "tipo": "ESCRIBIR",
+    "enunciado": "Escribe el código que guarde en una variable nombre lo que el usuario escribió en TextBox1 y lo muestre en Label1.",
+    "respuestaCorrecta": "Dim nombre As String\nnombre = TextBox1.Text\nLabel1.Text = nombre"
+  },
+  {
+    "nivel": 6,
+    "numero": 1,
+    "tipo": "MARCAR",
+    "enunciado": "¿Qué función convierte un texto en un número entero?",
+    "opciones": [
+      "a) CInt",
+      "b) CStr",
+      "c) CBool"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 6,
+    "numero": 2,
+    "tipo": "COMPLETAR",
+    "enunciado": "CDbl(\"3.5\") convierte el texto en un número ______ (con decimales).",
+    "respuestaCorrecta": "Double"
+  },
+  {
+    "nivel": 6,
+    "numero": 3,
+    "tipo": "MARCAR",
+    "enunciado": "¿Qué función verifica si un texto es un número?",
+    "opciones": [
+      "a) IsNumeric",
+      "b) IsText",
+      "c) IsInteger"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 6,
+    "numero": 4,
+    "tipo": "COMPLETAR",
+    "enunciado": "Para convertir un número en texto se usa CStr o el método .______()",
+    "respuestaCorrecta": "ToString"
+  },
+  {
+    "nivel": 6,
+    "numero": 5,
+    "tipo": "ESCRIBIR",
+    "enunciado": "Escribe el código que convierta el texto de TextBox1 en un número entero y lo guarde en la variable edad.",
+    "respuestaCorrecta": "Dim edad As Integer\nedad = CInt(TextBox1.Text)"
+  },
+  {
+    "nivel": 7,
+    "numero": 1,
+    "tipo": "MARCAR",
+    "enunciado": "¿Cuánto es 7 + 3 * 2?",
+    "opciones": [
+      "a) 13",
+      "b) 20",
+      "c) 16"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 7,
+    "numero": 2,
+    "tipo": "COMPLETAR",
+    "enunciado": "El operador ______ calcula el residuo de una división.",
+    "respuestaCorrecta": "Mod"
+  },
+  {
+    "nivel": 7,
+    "numero": 3,
+    "tipo": "MARCAR",
+    "enunciado": "¿Qué hace el operador \\ en una operación como 10 \\ 3?",
+    "opciones": [
+      "a) división entera (da 3)",
+      "b) potencia",
+      "c) unir textos"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 7,
+    "numero": 4,
+    "tipo": "COMPLETAR",
+    "enunciado": "El operador ^ sirve para calcular una ______.",
+    "respuestaCorrecta": "potencia"
+  },
+  {
+    "nivel": 7,
+    "numero": 5,
+    "tipo": "ESCRIBIR",
+    "enunciado": "Escribe el código que calcule el área de un rectángulo con las variables ancho y alto ya declaradas.",
+    "respuestaCorrecta": "Dim area As Double\narea = ancho * alto"
+  },
+  {
+    "nivel": 8,
+    "numero": 1,
+    "tipo": "MARCAR",
+    "enunciado": "¿Qué instrucción muestra una ventana emergente con un mensaje?",
+    "opciones": [
+      "a) MessageBox.Show",
+      "b) Console.Read",
+      "c) Label.Hide"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 8,
+    "numero": 2,
+    "tipo": "COMPLETAR",
+    "enunciado": "Para unir textos y variables en un mensaje se usa el operador ______.",
+    "respuestaCorrecta": "&"
+  },
+  {
+    "nivel": 8,
+    "numero": 3,
+    "tipo": "MARCAR",
+    "enunciado": "¿Qué muestra MessageBox.Show(\"2 + 3\")?",
+    "opciones": [
+      "a) 2 + 3",
+      "b) 5",
+      "c) un error"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 8,
+    "numero": 4,
+    "tipo": "COMPLETAR",
+    "enunciado": "Label1.Text = resultado muestra el valor de la variable ______ en la etiqueta.",
+    "respuestaCorrecta": "resultado"
+  },
+  {
+    "nivel": 8,
+    "numero": 5,
+    "tipo": "ESCRIBIR",
+    "enunciado": "Escribe una instrucción que muestre en un MessageBox: El resultado es (valor de la variable total).",
+    "respuestaCorrecta": "MessageBox.Show(\"El resultado es \" & total)"
+  },
+  {
+    "nivel": 9,
+    "numero": 1,
+    "tipo": "MARCAR",
+    "enunciado": "¿Qué función pide un dato al usuario mediante una ventana?",
+    "opciones": [
+      "a) InputBox",
+      "b) MessageBox",
+      "c) TextBox"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 9,
+    "numero": 2,
+    "tipo": "COMPLETAR",
+    "enunciado": "InputBox devuelve el dato ingresado como tipo ______.",
+    "respuestaCorrecta": "String (texto)"
+  },
+  {
+    "nivel": 9,
+    "numero": 3,
+    "tipo": "MARCAR",
+    "enunciado": "¿Cuál es el uso correcto?",
+    "opciones": [
+      "a) nombre = InputBox(\"¿Cómo te llamas?\")",
+      "b) InputBox = nombre",
+      "c) Input(\"nombre\")"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 9,
+    "numero": 4,
+    "tipo": "COMPLETAR",
+    "enunciado": "Para usar como número un dato de InputBox, primero hay que ______ el texto.",
+    "respuestaCorrecta": "convertir"
+  },
+  {
+    "nivel": 9,
+    "numero": 5,
+    "tipo": "ESCRIBIR",
+    "enunciado": "Escribe el código que pida un número con InputBox y lo guarde en una variable entera.",
+    "respuestaCorrecta": "Dim n As Integer\nn = CInt(InputBox(\"Ingresa un número:\"))"
+  },
+  {
+    "nivel": 10,
+    "numero": 1,
+    "tipo": "MARCAR",
+    "enunciado": "¿Cuál es el operador de \"diferente de\" en Visual Basic?",
+    "opciones": [
+      "a) <>",
+      "b) !=",
+      "c) =/="
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 10,
+    "numero": 2,
+    "tipo": "COMPLETAR",
+    "enunciado": "El operador lógico \"y\" se escribe ______ (también AndAlso).",
+    "respuestaCorrecta": "And"
+  },
+  {
+    "nivel": 10,
+    "numero": 3,
+    "tipo": "MARCAR",
+    "enunciado": "¿Cuál es el resultado de (5 > 3) And (2 > 4)?",
+    "opciones": [
+      "a) True",
+      "b) False"
+    ],
+    "respuestaCorrecta": "b"
+  },
+  {
+    "nivel": 10,
+    "numero": 4,
+    "tipo": "COMPLETAR",
+    "enunciado": "El operador ______ invierte un valor lógico.",
+    "respuestaCorrecta": "Not"
+  },
+  {
+    "nivel": 10,
+    "numero": 5,
+    "tipo": "ESCRIBIR",
+    "enunciado": "Escribe una condición que sea verdadera si numero está entre 1 y 10 (incluidos).",
+    "respuestaCorrecta": "numero >= 1 And numero <= 10"
+  },
+  {
+    "nivel": 11,
+    "numero": 1,
+    "tipo": "MARCAR",
+    "enunciado": "¿Qué palabra abre un condicional?",
+    "opciones": [
+      "a) If",
+      "b) For",
+      "c) Select"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 11,
+    "numero": 2,
+    "tipo": "COMPLETAR",
+    "enunciado": "If nota >= 11 ______ MessageBox.Show(\"Aprobado\") End If",
+    "respuestaCorrecta": "Then"
+  },
+  {
+    "nivel": 11,
+    "numero": 3,
+    "tipo": "MARCAR",
+    "enunciado": "Si la condición de un If simple es falsa, el bloque:",
+    "opciones": [
+      "a) se omite",
+      "b) se ejecuta",
+      "c) da error"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 11,
+    "numero": 4,
+    "tipo": "COMPLETAR",
+    "enunciado": "Todo If escrito en varias líneas debe cerrarse con ______.",
+    "respuestaCorrecta": "End If"
+  },
+  {
+    "nivel": 11,
+    "numero": 5,
+    "tipo": "ESCRIBIR",
+    "enunciado": "Escribe el código que muestre \"Aprobado\" si nota >= 11.",
+    "respuestaCorrecta": "If nota >= 11 Then\n    MessageBox.Show(\"Aprobado\")\nEnd If"
+  },
+  {
+    "nivel": 12,
+    "numero": 1,
+    "tipo": "MARCAR",
+    "enunciado": "¿Qué palabra ejecuta un bloque cuando la condición es falsa?",
+    "opciones": [
+      "a) Else",
+      "b) Then",
+      "c) Next"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 12,
+    "numero": 2,
+    "tipo": "COMPLETAR",
+    "enunciado": "If ... Then ... ______ (otra condición) Then ... End If permite evaluar varias condiciones seguidas.",
+    "respuestaCorrecta": "ElseIf"
+  },
+  {
+    "nivel": 12,
+    "numero": 3,
+    "tipo": "MARCAR",
+    "enunciado": "Con n = 4: If n Mod 2 = 0 muestra \"Par\", Else muestra \"Impar\". ¿Qué se muestra?",
+    "opciones": [
+      "a) Par",
+      "b) Impar"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 12,
+    "numero": 4,
+    "tipo": "COMPLETAR",
+    "enunciado": "Else y ElseIf se escriben dentro de un mismo bloque que se cierra con ______.",
+    "respuestaCorrecta": "End If"
+  },
+  {
+    "nivel": 12,
+    "numero": 5,
+    "tipo": "ESCRIBIR",
+    "enunciado": "Escribe el código que muestre \"Par\" o \"Impar\" según el valor de n.",
+    "respuestaCorrecta": "If n Mod 2 = 0 Then\n    MessageBox.Show(\"Par\")\nElse\n    MessageBox.Show(\"Impar\")\nEnd If"
+  },
+  {
+    "nivel": 13,
+    "numero": 1,
+    "tipo": "MARCAR",
+    "enunciado": "Un If dentro de otro If se llama:",
+    "opciones": [
+      "a) anidado",
+      "b) doble",
+      "c) cíclico"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 13,
+    "numero": 2,
+    "tipo": "COMPLETAR",
+    "enunciado": "Con ElseIf se evita escribir muchos If ______ uno dentro de otro.",
+    "respuestaCorrecta": "anidados"
+  },
+  {
+    "nivel": 13,
+    "numero": 3,
+    "tipo": "MARCAR",
+    "enunciado": "Con nota = 15: If nota >= 18 muestra \"Excelente\", ElseIf nota >= 11 muestra \"Aprobado\", Else muestra \"Desaprobado\". ¿Qué se muestra?",
+    "opciones": [
+      "a) Excelente",
+      "b) Aprobado",
+      "c) Desaprobado"
+    ],
+    "respuestaCorrecta": "b"
+  },
+  {
+    "nivel": 13,
+    "numero": 4,
+    "tipo": "COMPLETAR",
+    "enunciado": "Cada If que se abre en varias líneas necesita su propio ______.",
+    "respuestaCorrecta": "End If"
+  },
+  {
+    "nivel": 13,
+    "numero": 5,
+    "tipo": "ESCRIBIR",
+    "enunciado": "Escribe el código que muestre \"Niño\" si edad < 12, \"Adolescente\" si edad < 18 y \"Adulto\" en otro caso.",
+    "respuestaCorrecta": "If edad < 12 Then\n    MessageBox.Show(\"Niño\")\nElseIf edad < 18 Then\n    MessageBox.Show(\"Adolescente\")\nElse\n    MessageBox.Show(\"Adulto\")\nEnd If"
+  },
+  {
+    "nivel": 14,
+    "numero": 1,
+    "tipo": "MARCAR",
+    "enunciado": "¿Qué estructura elige entre varias opciones de una misma variable?",
+    "opciones": [
+      "a) Select Case",
+      "b) For",
+      "c) Do"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 14,
+    "numero": 2,
+    "tipo": "COMPLETAR",
+    "enunciado": "El caso que atiende cualquier valor no previsto se escribe ______.",
+    "respuestaCorrecta": "Case Else"
+  },
+  {
+    "nivel": 14,
+    "numero": 3,
+    "tipo": "MARCAR",
+    "enunciado": "¿Con qué se cierra un Select Case?",
+    "opciones": [
+      "a) End Select",
+      "b) End If",
+      "c) Next"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 14,
+    "numero": 4,
+    "tipo": "COMPLETAR",
+    "enunciado": "En Select Case dia, la palabra ______ 1 introduce lo que se hace cuando dia vale 1.",
+    "respuestaCorrecta": "Case"
+  },
+  {
+    "nivel": 14,
+    "numero": 5,
+    "tipo": "ESCRIBIR",
+    "enunciado": "Escribe un Select Case que muestre \"Lunes\", \"Martes\" o \"Miércoles\" según dia (1, 2 o 3) y \"Día no válido\" en otro caso.",
+    "respuestaCorrecta": "Select Case dia\n    Case 1\n        MessageBox.Show(\"Lunes\")\n    Case 2\n        MessageBox.Show(\"Martes\")\n    Case 3\n        MessageBox.Show(\"Miércoles\")\n    Case Else\n        MessageBox.Show(\"Día no válido\")\nEnd Select"
+  },
+  {
+    "nivel": 15,
+    "numero": 1,
+    "tipo": "MARCAR",
+    "enunciado": "¿Cuántas veces se repite For i = 1 To 5?",
+    "opciones": [
+      "a) 5",
+      "b) 4",
+      "c) 6"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 15,
+    "numero": 2,
+    "tipo": "COMPLETAR",
+    "enunciado": "For i = 1 To 10 ______ 2 cuenta de dos en dos.",
+    "respuestaCorrecta": "Step"
+  },
+  {
+    "nivel": 15,
+    "numero": 3,
+    "tipo": "MARCAR",
+    "enunciado": "¿Con qué se cierra un bucle For?",
+    "opciones": [
+      "a) Next",
+      "b) End For",
+      "c) Loop"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 15,
+    "numero": 4,
+    "tipo": "COMPLETAR",
+    "enunciado": "Si no escribes Step, el contador aumenta en ______ en cada vuelta.",
+    "respuestaCorrecta": "1"
+  },
+  {
+    "nivel": 15,
+    "numero": 5,
+    "tipo": "ESCRIBIR",
+    "enunciado": "Escribe un bucle que muestre en un ListBox los números pares del 2 al 20.",
+    "respuestaCorrecta": "For i = 2 To 20 Step 2\n    ListBox1.Items.Add(i)\nNext"
+  },
+  {
+    "nivel": 16,
+    "numero": 1,
+    "tipo": "MARCAR",
+    "enunciado": "El bucle While evalúa la condición:",
+    "opciones": [
+      "a) antes de cada vuelta",
+      "b) después de cada vuelta",
+      "c) nunca"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 16,
+    "numero": 2,
+    "tipo": "COMPLETAR",
+    "enunciado": "Do While condicion ... ______",
+    "respuestaCorrecta": "Loop"
+  },
+  {
+    "nivel": 16,
+    "numero": 3,
+    "tipo": "MARCAR",
+    "enunciado": "Un bucle While puede no ejecutarse ninguna vez cuando:",
+    "opciones": [
+      "a) la condición es falsa desde el inicio",
+      "b) hay muchas variables",
+      "c) falta un MessageBox"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 16,
+    "numero": 4,
+    "tipo": "COMPLETAR",
+    "enunciado": "Para evitar un bucle infinito hay que ______ dentro del bucle la variable que usa la condición.",
+    "respuestaCorrecta": "modificar (actualizar)"
+  },
+  {
+    "nivel": 16,
+    "numero": 5,
+    "tipo": "ESCRIBIR",
+    "enunciado": "Escribe un bucle While que muestre en un ListBox los números del 10 al 1.",
+    "respuestaCorrecta": "Dim n As Integer = 10\nWhile n >= 1\n    ListBox1.Items.Add(n)\n    n = n - 1\nEnd While"
+  },
+  {
+    "nivel": 17,
+    "numero": 1,
+    "tipo": "MARCAR",
+    "enunciado": "Do ... Loop Until condicion evalúa la condición:",
+    "opciones": [
+      "a) al final de cada vuelta",
+      "b) al inicio",
+      "c) nunca"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 17,
+    "numero": 2,
+    "tipo": "COMPLETAR",
+    "enunciado": "Do ... Loop ______ opcion = 0",
+    "respuestaCorrecta": "Until"
+  },
+  {
+    "nivel": 17,
+    "numero": 3,
+    "tipo": "MARCAR",
+    "enunciado": "El bucle Do ... Loop Until se ejecuta como mínimo:",
+    "opciones": [
+      "a) una vez",
+      "b) cero veces",
+      "c) dos veces"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 17,
+    "numero": 4,
+    "tipo": "COMPLETAR",
+    "enunciado": "En Do ... Loop Until, el bucle termina cuando la condición es ______.",
+    "respuestaCorrecta": "verdadera"
+  },
+  {
+    "nivel": 17,
+    "numero": 5,
+    "tipo": "ESCRIBIR",
+    "enunciado": "Escribe un bucle que pida una clave con InputBox hasta que se ingrese 1234.",
+    "respuestaCorrecta": "Dim clave As String\nDo\n    clave = InputBox(\"Ingresa la clave:\")\nLoop Until clave = \"1234\""
+  },
+  {
+    "nivel": 18,
+    "numero": 1,
+    "tipo": "MARCAR",
+    "enunciado": "¿Qué instrucción crea un arreglo de 5 enteros?",
+    "opciones": [
+      "a) Dim a(4) As Integer",
+      "b) Dim a[5] As Integer",
+      "c) Array a = 5"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 18,
+    "numero": 2,
+    "tipo": "COMPLETAR",
+    "enunciado": "En Visual Basic, el primer elemento de un arreglo está en el índice ______.",
+    "respuestaCorrecta": "0"
+  },
+  {
+    "nivel": 18,
+    "numero": 3,
+    "tipo": "MARCAR",
+    "enunciado": "¿Cuántos elementos tiene Dim notas(9) As Double?",
+    "opciones": [
+      "a) 10",
+      "b) 9",
+      "c) 8"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 18,
+    "numero": 4,
+    "tipo": "COMPLETAR",
+    "enunciado": "Para recorrer un arreglo se usa normalmente el bucle ______.",
+    "respuestaCorrecta": "For"
+  },
+  {
+    "nivel": 18,
+    "numero": 5,
+    "tipo": "ESCRIBIR",
+    "enunciado": "Escribe el código que guarde 5 números ingresados con InputBox en un arreglo.",
+    "respuestaCorrecta": "Dim numeros(4) As Integer\nFor i = 0 To 4\n    numeros(i) = CInt(InputBox(\"Ingresa un número:\"))\nNext"
+  },
+  {
+    "nivel": 19,
+    "numero": 1,
+    "tipo": "MARCAR",
+    "enunciado": "¿Cómo se crea una lista de números enteros?",
+    "opciones": [
+      "a) Dim lista As New List(Of Integer)",
+      "b) Dim lista As Lista Integer",
+      "c) lista = []"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 19,
+    "numero": 2,
+    "tipo": "COMPLETAR",
+    "enunciado": "lista.______(5) agrega el número 5 a la lista.",
+    "respuestaCorrecta": "Add"
+  },
+  {
+    "nivel": 19,
+    "numero": 3,
+    "tipo": "MARCAR",
+    "enunciado": "¿Qué devuelve lista.Count?",
+    "opciones": [
+      "a) la cantidad de elementos",
+      "b) el primer elemento",
+      "c) el último elemento"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 19,
+    "numero": 4,
+    "tipo": "COMPLETAR",
+    "enunciado": "ListBox1.Items.______(\"Hola\") agrega un elemento al ListBox.",
+    "respuestaCorrecta": "Add"
+  },
+  {
+    "nivel": 19,
+    "numero": 5,
+    "tipo": "ESCRIBIR",
+    "enunciado": "Escribe el código que agregue los números del 1 al 5 a un ListBox.",
+    "respuestaCorrecta": "For i = 1 To 5\n    ListBox1.Items.Add(i)\nNext"
+  },
+  {
+    "nivel": 20,
+    "numero": 1,
+    "tipo": "MARCAR",
+    "enunciado": "¿Qué devuelve \"Hola\".Length?",
+    "opciones": [
+      "a) 4",
+      "b) 3",
+      "c) 5"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 20,
+    "numero": 2,
+    "tipo": "COMPLETAR",
+    "enunciado": "\"Sol\" & \"es\" devuelve \"______\".",
+    "respuestaCorrecta": "Soles"
+  },
+  {
+    "nivel": 20,
+    "numero": 3,
+    "tipo": "MARCAR",
+    "enunciado": "¿Qué hace \"hola\".ToUpper()?",
+    "opciones": [
+      "a) lo convierte en \"HOLA\"",
+      "b) lo convierte en \"Hola\"",
+      "c) borra el texto"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 20,
+    "numero": 4,
+    "tipo": "COMPLETAR",
+    "enunciado": "El método ______ elimina los espacios al inicio y al final de un texto.",
+    "respuestaCorrecta": "Trim"
+  },
+  {
+    "nivel": 20,
+    "numero": 5,
+    "tipo": "ESCRIBIR",
+    "enunciado": "Escribe el código que muestre cuántas letras tiene el texto de TextBox1.",
+    "respuestaCorrecta": "MessageBox.Show(TextBox1.Text.Length.ToString())"
+  },
+  {
+    "nivel": 21,
+    "numero": 1,
+    "tipo": "MARCAR",
+    "enunciado": "Una Function se diferencia de una Sub en que la función:",
+    "opciones": [
+      "a) devuelve un valor",
+      "b) no tiene nombre",
+      "c) no recibe datos"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 21,
+    "numero": 2,
+    "tipo": "COMPLETAR",
+    "enunciado": "Los datos que recibe un procedimiento entre paréntesis se llaman ______.",
+    "respuestaCorrecta": "parámetros"
+  },
+  {
+    "nivel": 21,
+    "numero": 3,
+    "tipo": "MARCAR",
+    "enunciado": "¿Con qué palabra una función devuelve su resultado?",
+    "opciones": [
+      "a) Return",
+      "b) Exit",
+      "c) Give"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 21,
+    "numero": 4,
+    "tipo": "COMPLETAR",
+    "enunciado": "Una función termina con End ______.",
+    "respuestaCorrecta": "Function"
+  },
+  {
+    "nivel": 21,
+    "numero": 5,
+    "tipo": "ESCRIBIR",
+    "enunciado": "Escribe una función que reciba un número entero y devuelva su doble.",
+    "respuestaCorrecta": "Function Doble(n As Integer) As Integer\n    Return n * 2\nEnd Function"
+  },
+  {
+    "nivel": 22,
+    "numero": 1,
+    "tipo": "MARCAR",
+    "enunciado": "Para repetir una lectura hasta que el dato sea válido conviene usar:",
+    "opciones": [
+      "a) Do ... Loop Until",
+      "b) Select Case",
+      "c) Dim"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 22,
+    "numero": 2,
+    "tipo": "COMPLETAR",
+    "enunciado": "Para guardar y recorrer varias notas se usa un ______ y un bucle For.",
+    "respuestaCorrecta": "arreglo"
+  },
+  {
+    "nivel": 22,
+    "numero": 3,
+    "tipo": "MARCAR",
+    "enunciado": "Para elegir entre las opciones de un menú (1, 2, 3...) lo más cómodo es:",
+    "opciones": [
+      "a) Select Case",
+      "b) un acumulador",
+      "c) un ListBox"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 22,
+    "numero": 4,
+    "tipo": "COMPLETAR",
+    "enunciado": "Para calcular un promedio se usa un ______ que suma las notas y luego se divide entre la cantidad.",
+    "respuestaCorrecta": "acumulador"
+  },
+  {
+    "nivel": 22,
+    "numero": 5,
+    "tipo": "ESCRIBIR",
+    "enunciado": "Escribe el código del botón que pida 5 notas con InputBox, calcule el promedio y muestre \"Aprobado\" si es >= 11 o \"Desaprobado\" si no.",
+    "respuestaCorrecta": "Private Sub Button1_Click(sender As Object, e As EventArgs) Handles Button1.Click\n    Dim suma As Double = 0\n    Dim nota As Double\n    For i = 1 To 5\n        nota = CDbl(InputBox(\"Ingresa la nota \" & i & \":\"))\n        suma = suma + nota\n    Next\n    Dim prom As Double = suma / 5\n    If prom >= 11 Then\n        MessageBox.Show(\"Aprobado\")\n    Else\n        MessageBox.Show(\"Desaprobado\")\n    End If\nEnd Sub"
+  }
+]

@@ -1,0 +1,676 @@
+[
+  {
+    "nivel": 1,
+    "numero": 1,
+    "tipo": "MARCAR",
+    "enunciado": "Un algoritmo es:",
+    "opciones": [
+      "a) un lenguaje de programación",
+      "b) una serie ordenada de pasos para resolver un problema",
+      "c) un tipo de computadora"
+    ],
+    "respuestaCorrecta": "b"
+  },
+  {
+    "nivel": 1,
+    "numero": 2,
+    "tipo": "COMPLETAR",
+    "enunciado": "Un programa es un conjunto de ______ que la computadora ejecuta.",
+    "respuestaCorrecta": "instrucciones"
+  },
+  {
+    "nivel": 1,
+    "numero": 3,
+    "tipo": "MARCAR",
+    "enunciado": "¿Cuál es un algoritmo de la vida diaria?",
+    "opciones": [
+      "a) una receta de cocina",
+      "b) un color",
+      "c) una canción"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 1,
+    "numero": 4,
+    "tipo": "COMPLETAR",
+    "enunciado": "La persona que escribe programas se llama ______.",
+    "respuestaCorrecta": "programador"
+  },
+  {
+    "nivel": 1,
+    "numero": 5,
+    "tipo": "ESCRIBIR",
+    "enunciado": "Escribe un algoritmo de 3 pasos para lavarte los dientes.",
+    "respuestaCorrecta": "Ejemplo: 1) poner pasta en el cepillo, 2) cepillar los dientes, 3) enjuagar la boca."
+  },
+  {
+    "nivel": 2,
+    "numero": 1,
+    "tipo": "MARCAR",
+    "enunciado": "El dato que el usuario ingresa es la:",
+    "opciones": [
+      "a) entrada",
+      "b) proceso",
+      "c) salida"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 2,
+    "numero": 2,
+    "tipo": "COMPLETAR",
+    "enunciado": "Mostrar el resultado en pantalla es la ______.",
+    "respuestaCorrecta": "salida"
+  },
+  {
+    "nivel": 2,
+    "numero": 3,
+    "tipo": "MARCAR",
+    "enunciado": "En \"sumar dos números\", el proceso es:",
+    "opciones": [
+      "a) pedir los números",
+      "b) calcular la suma",
+      "c) mostrar el resultado"
+    ],
+    "respuestaCorrecta": "b"
+  },
+  {
+    "nivel": 2,
+    "numero": 4,
+    "tipo": "COMPLETAR",
+    "enunciado": "Los tres componentes de un programa son entrada, ______ y salida.",
+    "respuestaCorrecta": "proceso"
+  },
+  {
+    "nivel": 2,
+    "numero": 5,
+    "tipo": "ESCRIBIR",
+    "enunciado": "Identifica la entrada, el proceso y la salida para calcular el área de un rectángulo.",
+    "respuestaCorrecta": "Entrada: base y altura. Proceso: base * altura. Salida: el área."
+  },
+  {
+    "nivel": 3,
+    "numero": 1,
+    "tipo": "MARCAR",
+    "enunciado": "Una variable es:",
+    "opciones": [
+      "a) un espacio de memoria con nombre que guarda un dato",
+      "b) un tipo de error",
+      "c) un comando de pantalla"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 3,
+    "numero": 2,
+    "tipo": "COMPLETAR",
+    "enunciado": "El tipo de dato adecuado para 3.14 es ______.",
+    "respuestaCorrecta": "real (decimal)"
+  },
+  {
+    "nivel": 3,
+    "numero": 3,
+    "tipo": "MARCAR",
+    "enunciado": "¿Qué tipo de dato es \"Hola\"?",
+    "opciones": [
+      "a) entero",
+      "b) cadena (texto)",
+      "c) lógico"
+    ],
+    "respuestaCorrecta": "b"
+  },
+  {
+    "nivel": 3,
+    "numero": 4,
+    "tipo": "COMPLETAR",
+    "enunciado": "Un dato que solo puede ser verdadero o falso es de tipo ______.",
+    "respuestaCorrecta": "lógico (booleano)"
+  },
+  {
+    "nivel": 3,
+    "numero": 5,
+    "tipo": "ESCRIBIR",
+    "enunciado": "Escribe en pseudocódigo la asignación de 18 a una variable llamada edad.",
+    "respuestaCorrecta": "edad <- 18"
+  },
+  {
+    "nivel": 4,
+    "numero": 1,
+    "tipo": "MARCAR",
+    "enunciado": "¿Cuánto es 7 + 3 * 2?",
+    "opciones": [
+      "a) 20",
+      "b) 13",
+      "c) 16"
+    ],
+    "respuestaCorrecta": "b"
+  },
+  {
+    "nivel": 4,
+    "numero": 2,
+    "tipo": "COMPLETAR",
+    "enunciado": "El operador que da el residuo de una división es ______.",
+    "respuestaCorrecta": "MOD (o %)"
+  },
+  {
+    "nivel": 4,
+    "numero": 3,
+    "tipo": "MARCAR",
+    "enunciado": "¿Cuánto es 10 MOD 3?",
+    "opciones": [
+      "a) 1",
+      "b) 3",
+      "c) 0"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 4,
+    "numero": 4,
+    "tipo": "COMPLETAR",
+    "enunciado": "2 ^ 3 = ______",
+    "respuestaCorrecta": "8"
+  },
+  {
+    "nivel": 4,
+    "numero": 5,
+    "tipo": "ESCRIBIR",
+    "enunciado": "Escribe la expresión para calcular el promedio de a, b y c.",
+    "respuestaCorrecta": "(a + b + c) / 3"
+  },
+  {
+    "nivel": 5,
+    "numero": 1,
+    "tipo": "MARCAR",
+    "enunciado": "El resultado de 5 > 3 es:",
+    "opciones": [
+      "a) verdadero",
+      "b) falso",
+      "c) error"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 5,
+    "numero": 2,
+    "tipo": "COMPLETAR",
+    "enunciado": "El operador lógico \"y\" se escribe ______.",
+    "respuestaCorrecta": "AND"
+  },
+  {
+    "nivel": 5,
+    "numero": 3,
+    "tipo": "MARCAR",
+    "enunciado": "¿Cuál es el resultado de Verdadero AND Falso?",
+    "opciones": [
+      "a) verdadero",
+      "b) falso"
+    ],
+    "respuestaCorrecta": "b"
+  },
+  {
+    "nivel": 5,
+    "numero": 4,
+    "tipo": "COMPLETAR",
+    "enunciado": "El operador que invierte un valor lógico es ______.",
+    "respuestaCorrecta": "NOT"
+  },
+  {
+    "nivel": 5,
+    "numero": 5,
+    "tipo": "ESCRIBIR",
+    "enunciado": "Escribe una condición que sea verdadera si edad es mayor o igual que 18 y menor que 65.",
+    "respuestaCorrecta": "edad >= 18 AND edad < 65"
+  },
+  {
+    "nivel": 6,
+    "numero": 1,
+    "tipo": "MARCAR",
+    "enunciado": "¿Qué palabra inicia un condicional?",
+    "opciones": [
+      "a) SI",
+      "b) PARA",
+      "c) FIN"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 6,
+    "numero": 2,
+    "tipo": "COMPLETAR",
+    "enunciado": "SI nota >= 11 ENTONCES ... ______ (cierre del condicional).",
+    "respuestaCorrecta": "FinSi"
+  },
+  {
+    "nivel": 6,
+    "numero": 3,
+    "tipo": "MARCAR",
+    "enunciado": "Si la condición de un SI simple es falsa, el bloque:",
+    "opciones": [
+      "a) se ejecuta",
+      "b) se omite",
+      "c) da error"
+    ],
+    "respuestaCorrecta": "b"
+  },
+  {
+    "nivel": 6,
+    "numero": 4,
+    "tipo": "COMPLETAR",
+    "enunciado": "SI x > 0 ENTONCES Escribir \"______\"",
+    "respuestaCorrecta": "positivo"
+  },
+  {
+    "nivel": 6,
+    "numero": 5,
+    "tipo": "ESCRIBIR",
+    "enunciado": "Escribe el pseudocódigo que muestre \"Aprobado\" si nota >= 11.",
+    "respuestaCorrecta": "Si nota >= 11 Entonces\n    Escribir \"Aprobado\"\nFinSi"
+  },
+  {
+    "nivel": 7,
+    "numero": 1,
+    "tipo": "MARCAR",
+    "enunciado": "¿Qué parte se ejecuta cuando la condición es falsa?",
+    "opciones": [
+      "a) ENTONCES",
+      "b) SINO",
+      "c) FinSi"
+    ],
+    "respuestaCorrecta": "b"
+  },
+  {
+    "nivel": 7,
+    "numero": 2,
+    "tipo": "COMPLETAR",
+    "enunciado": "SI ... ENTONCES ... ______ ... FinSi",
+    "respuestaCorrecta": "SINO"
+  },
+  {
+    "nivel": 7,
+    "numero": 3,
+    "tipo": "MARCAR",
+    "enunciado": "Un SI dentro de otro SI se llama:",
+    "opciones": [
+      "a) anidado",
+      "b) cíclico",
+      "c) doble"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 7,
+    "numero": 4,
+    "tipo": "COMPLETAR",
+    "enunciado": "Para decidir entre tres rangos de nota se usan condicionales ______.",
+    "respuestaCorrecta": "anidados"
+  },
+  {
+    "nivel": 7,
+    "numero": 5,
+    "tipo": "ESCRIBIR",
+    "enunciado": "Escribe un programa que diga si un número n es par o impar.",
+    "respuestaCorrecta": "Si n MOD 2 = 0 Entonces\n    Escribir \"Par\"\nSiNo\n    Escribir \"Impar\"\nFinSi"
+  },
+  {
+    "nivel": 8,
+    "numero": 1,
+    "tipo": "MARCAR",
+    "enunciado": "¿Qué estructura sirve para elegir entre varias opciones de una misma variable?",
+    "opciones": [
+      "a) SEGÚN",
+      "b) MIENTRAS",
+      "c) PARA"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 8,
+    "numero": 2,
+    "tipo": "COMPLETAR",
+    "enunciado": "El caso que se ejecuta cuando ninguno coincide es ______.",
+    "respuestaCorrecta": "De Otro Modo (default)"
+  },
+  {
+    "nivel": 8,
+    "numero": 3,
+    "tipo": "MARCAR",
+    "enunciado": "Para un menú de 5 opciones conviene:",
+    "opciones": [
+      "a) 5 variables",
+      "b) selección múltiple",
+      "c) un bucle"
+    ],
+    "respuestaCorrecta": "b"
+  },
+  {
+    "nivel": 8,
+    "numero": 4,
+    "tipo": "COMPLETAR",
+    "enunciado": "SEGÚN dia HACER ... ______ (cierre de la estructura).",
+    "respuestaCorrecta": "FinSegún"
+  },
+  {
+    "nivel": 8,
+    "numero": 5,
+    "tipo": "ESCRIBIR",
+    "enunciado": "Escribe un SEGÚN que muestre \"Enero\", \"Febrero\" o \"Marzo\" según numero (1, 2 o 3), y \"No válido\" en otro caso.",
+    "respuestaCorrecta": "Segun numero Hacer\n    1: Escribir \"Enero\"\n    2: Escribir \"Febrero\"\n    3: Escribir \"Marzo\"\n    De Otro Modo:\n        Escribir \"No válido\"\nFinSegun"
+  },
+  {
+    "nivel": 9,
+    "numero": 1,
+    "tipo": "MARCAR",
+    "enunciado": "Para repetir algo cuando sabes cuántas veces, usas:",
+    "opciones": [
+      "a) PARA",
+      "b) SI",
+      "c) SEGÚN"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 9,
+    "numero": 2,
+    "tipo": "COMPLETAR",
+    "enunciado": "PARA i <- 1 Hasta 5 ______ 1 HACER",
+    "respuestaCorrecta": "Con Paso"
+  },
+  {
+    "nivel": 9,
+    "numero": 3,
+    "tipo": "MARCAR",
+    "enunciado": "¿Cuántas veces se repite PARA i <- 1 Hasta 4?",
+    "opciones": [
+      "a) 3",
+      "b) 4",
+      "c) 5"
+    ],
+    "respuestaCorrecta": "b"
+  },
+  {
+    "nivel": 9,
+    "numero": 4,
+    "tipo": "COMPLETAR",
+    "enunciado": "La variable que cuenta las vueltas del bucle se llama ______.",
+    "respuestaCorrecta": "contador"
+  },
+  {
+    "nivel": 9,
+    "numero": 5,
+    "tipo": "ESCRIBIR",
+    "enunciado": "Escribe un bucle que muestre los números del 1 al 10.",
+    "respuestaCorrecta": "Para i <- 1 Hasta 10 Con Paso 1 Hacer\n    Escribir i\nFinPara"
+  },
+  {
+    "nivel": 10,
+    "numero": 1,
+    "tipo": "MARCAR",
+    "enunciado": "MIENTRAS evalúa la condición:",
+    "opciones": [
+      "a) al inicio",
+      "b) al final",
+      "c) nunca"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 10,
+    "numero": 2,
+    "tipo": "COMPLETAR",
+    "enunciado": "REPETIR ... HASTA QUE ______. Este bucle se ejecuta al menos una vez.",
+    "respuestaCorrecta": "condición"
+  },
+  {
+    "nivel": 10,
+    "numero": 3,
+    "tipo": "MARCAR",
+    "enunciado": "Un bucle infinito ocurre cuando:",
+    "opciones": [
+      "a) la condición nunca se vuelve falsa",
+      "b) hay muchas variables",
+      "c) falta un SI"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 10,
+    "numero": 4,
+    "tipo": "COMPLETAR",
+    "enunciado": "MIENTRAS ... HACER ... ______",
+    "respuestaCorrecta": "FinMientras"
+  },
+  {
+    "nivel": 10,
+    "numero": 5,
+    "tipo": "ESCRIBIR",
+    "enunciado": "Escribe un bucle que sume números ingresados hasta que el usuario escriba 0.",
+    "respuestaCorrecta": "suma <- 0\nLeer n\nMientras n <> 0 Hacer\n    suma <- suma + n\n    Leer n\nFinMientras\nEscribir suma"
+  },
+  {
+    "nivel": 11,
+    "numero": 1,
+    "tipo": "MARCAR",
+    "enunciado": "Un bucle dentro de otro bucle se llama:",
+    "opciones": [
+      "a) anidado",
+      "b) infinito",
+      "c) doble condición"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 11,
+    "numero": 2,
+    "tipo": "COMPLETAR",
+    "enunciado": "Si el bucle externo da 3 vueltas y el interno 4, el total es ______ repeticiones.",
+    "respuestaCorrecta": "12"
+  },
+  {
+    "nivel": 11,
+    "numero": 3,
+    "tipo": "MARCAR",
+    "enunciado": "¿Para qué se usan los bucles anidados?",
+    "opciones": [
+      "a) tablas y matrices",
+      "b) declarar variables",
+      "c) comentar código"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 11,
+    "numero": 4,
+    "tipo": "COMPLETAR",
+    "enunciado": "El bucle ______ se completa entero por cada vuelta del bucle externo.",
+    "respuestaCorrecta": "interno"
+  },
+  {
+    "nivel": 11,
+    "numero": 5,
+    "tipo": "ESCRIBIR",
+    "enunciado": "Escribe el pseudocódigo que muestre las tablas de multiplicar del 1 al 3 (hasta x10).",
+    "respuestaCorrecta": "Para t <- 1 Hasta 3 Hacer\n    Para i <- 1 Hasta 10 Hacer\n        Escribir t, \" x \", i, \" = \", t * i\n    FinPara\nFinPara"
+  },
+  {
+    "nivel": 12,
+    "numero": 1,
+    "tipo": "MARCAR",
+    "enunciado": "Un arreglo es:",
+    "opciones": [
+      "a) un conjunto de datos del mismo tipo con un solo nombre",
+      "b) una sola variable",
+      "c) un tipo de bucle"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 12,
+    "numero": 2,
+    "tipo": "COMPLETAR",
+    "enunciado": "En la mayoría de lenguajes, el primer elemento está en el índice ______.",
+    "respuestaCorrecta": "0"
+  },
+  {
+    "nivel": 12,
+    "numero": 3,
+    "tipo": "MARCAR",
+    "enunciado": "¿Qué hace notas[3]?",
+    "opciones": [
+      "a) accede al elemento en la posición 3",
+      "b) suma 3",
+      "c) borra el arreglo"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 12,
+    "numero": 4,
+    "tipo": "COMPLETAR",
+    "enunciado": "Para recorrer un arreglo normalmente se usa el bucle ______.",
+    "respuestaCorrecta": "PARA"
+  },
+  {
+    "nivel": 12,
+    "numero": 5,
+    "tipo": "ESCRIBIR",
+    "enunciado": "Declara un arreglo de 5 números y guarda 10 en la primera posición (PSeInt).",
+    "respuestaCorrecta": "Dimension numeros[5]\nnumeros[1] <- 10"
+  },
+  {
+    "nivel": 13,
+    "numero": 1,
+    "tipo": "MARCAR",
+    "enunciado": "Una función es:",
+    "opciones": [
+      "a) un bloque de código reutilizable que realiza una tarea",
+      "b) un tipo de variable",
+      "c) un error"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 13,
+    "numero": 2,
+    "tipo": "COMPLETAR",
+    "enunciado": "Los datos que recibe una función se llaman ______.",
+    "respuestaCorrecta": "parámetros"
+  },
+  {
+    "nivel": 13,
+    "numero": 3,
+    "tipo": "MARCAR",
+    "enunciado": "¿Cuál devuelve un valor?",
+    "opciones": [
+      "a) función",
+      "b) comentario",
+      "c) etiqueta"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 13,
+    "numero": 4,
+    "tipo": "COMPLETAR",
+    "enunciado": "Para ejecutar una función hay que ______.",
+    "respuestaCorrecta": "llamarla"
+  },
+  {
+    "nivel": 13,
+    "numero": 5,
+    "tipo": "ESCRIBIR",
+    "enunciado": "Escribe una función que reciba dos números y devuelva su suma.",
+    "respuestaCorrecta": "Funcion r <- sumar(a, b)\n    r <- a + b\nFinFuncion"
+  },
+  {
+    "nivel": 14,
+    "numero": 1,
+    "tipo": "MARCAR",
+    "enunciado": "Un error de sintaxis es:",
+    "opciones": [
+      "a) escribir mal una instrucción",
+      "b) un resultado distinto al esperado",
+      "c) un bucle infinito"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 14,
+    "numero": 2,
+    "tipo": "COMPLETAR",
+    "enunciado": "El proceso de encontrar y corregir errores se llama ______.",
+    "respuestaCorrecta": "depuración"
+  },
+  {
+    "nivel": 14,
+    "numero": 3,
+    "tipo": "MARCAR",
+    "enunciado": "Un error lógico es cuando:",
+    "opciones": [
+      "a) el programa no inicia",
+      "b) corre pero da un resultado incorrecto",
+      "c) falta una palabra reservada"
+    ],
+    "respuestaCorrecta": "b"
+  },
+  {
+    "nivel": 14,
+    "numero": 4,
+    "tipo": "COMPLETAR",
+    "enunciado": "Seguir un algoritmo paso a paso con datos de prueba se llama prueba de ______.",
+    "respuestaCorrecta": "escritorio"
+  },
+  {
+    "nivel": 14,
+    "numero": 5,
+    "tipo": "ESCRIBIR",
+    "enunciado": "Corrige el error: promedio <- a + b / 2",
+    "respuestaCorrecta": "Faltan los paréntesis por la prioridad de operadores:\npromedio <- (a + b) / 2"
+  },
+  {
+    "nivel": 15,
+    "numero": 1,
+    "tipo": "MARCAR",
+    "enunciado": "Para repetir una pregunta hasta que la respuesta sea válida usas:",
+    "opciones": [
+      "a) REPETIR / MIENTRAS",
+      "b) SEGÚN",
+      "c) una función"
+    ],
+    "respuestaCorrecta": "a"
+  },
+  {
+    "nivel": 15,
+    "numero": 2,
+    "tipo": "COMPLETAR",
+    "enunciado": "Para calcular un factorial se usa un bucle ______ y un acumulador.",
+    "respuestaCorrecta": "PARA"
+  },
+  {
+    "nivel": 15,
+    "numero": 3,
+    "tipo": "MARCAR",
+    "enunciado": "Para guardar 30 notas conviene usar:",
+    "opciones": [
+      "a) 30 variables",
+      "b) un arreglo",
+      "c) un SI"
+    ],
+    "respuestaCorrecta": "b"
+  },
+  {
+    "nivel": 15,
+    "numero": 4,
+    "tipo": "COMPLETAR",
+    "enunciado": "La variable que va sumando valores en cada vuelta se llama ______.",
+    "respuestaCorrecta": "acumulador"
+  },
+  {
+    "nivel": 15,
+    "numero": 5,
+    "tipo": "ESCRIBIR",
+    "enunciado": "Escribe un algoritmo que pida 5 notas, calcule el promedio y muestre \"Aprobado\" si es >= 11.",
+    "respuestaCorrecta": "suma <- 0\nPara i <- 1 Hasta 5 Hacer\n    Leer nota\n    suma <- suma + nota\nFinPara\nprom <- suma / 5\nSi prom >= 11 Entonces\n    Escribir \"Aprobado\"\nSiNo\n    Escribir \"Desaprobado\"\nFinSi"
+  }
+]

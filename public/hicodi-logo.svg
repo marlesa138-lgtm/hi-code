@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640">
+  <rect width="640" height="640" rx="48" fill="#ffffff"/>
+  <g fill="none" stroke="#174F86" stroke-width="34" stroke-linecap="square" stroke-linejoin="round">
+    <path d="M150 250V135h120v220H150v-105"/>
+    <path d="M170 255c50-70 145-92 225-38"/>
+    <path d="M395 170c42 28 68 70 76 118"/>
+    <path d="M190 430c-70-70-70-182 0-252"/>
+  </g>
+  <path d="M280 392c0-78 62-142 140-142 53 0 101 29 125 77l-62 31c-12-28-40-46-70-46-43 0-78 35-78 80 0 46 35 81 78 81 31 0 58-18 71-46l62 31c-24 48-72 77-126 77-78 0-140-64-140-143z" fill="#174F86"/>
+  <path d="M404 295l148-96-22 132-46-24-68 72z" fill="#174F86" stroke="#174F86" stroke-width="12" stroke-linejoin="round"/>
+  <text x="320" y="555" text-anchor="middle" font-family="Trebuchet MS, Arial, sans-serif" font-size="70" font-weight="900" fill="#174F86">hi code</text>
+  <text x="320" y="600" text-anchor="middle" font-family="Trebuchet MS, Arial, sans-serif" font-size="23" font-weight="800" letter-spacing="5" fill="#6f7a86">APRENDE A PROGRAMAR</text>
+</svg>
