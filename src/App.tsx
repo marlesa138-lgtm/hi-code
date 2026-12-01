@@ -44,9 +44,9 @@ const lessons: Lesson[] = lessonTitles.map(([title, subtitle], index) => {
 function App() {
   const [tab, setTab] = useState<Tab>('home')
   const [videoLinks] = useState<[string, string, string]>(() => [
-    localStorage.getItem('video-unit-1') ?? '',
-    localStorage.getItem('video-unit-2') ?? '',
-    localStorage.getItem('video-unit-3') ?? 'https://www.youtube.com/playlist?list=PLj3D2mqzSts23TUxXwS8fj81C_mVQUHuR',
+    localStorage.getItem('video-unit-1')?.trim() || '',
+    localStorage.getItem('video-unit-2')?.trim() || '',
+    localStorage.getItem('video-unit-3')?.trim() || 'https://www.youtube.com/playlist?list=PLj3D2mqzSts23TUxXwS8fj81C_mVQUHuR',
   ])
   const [storeCategory, setStoreCategory] = useState<'todo' | 'boosters' | 'personalization'>('todo')
   const [theorySearch, setTheorySearch] = useState('')
@@ -727,7 +727,7 @@ function App() {
                 { name: 'Unidad 2', title: 'PSeInt', index: 1 },
                 { name: 'Unidad 3', title: 'Visual Basic', index: 2 },
               ].filter((video) => `${video.name} ${video.title}`.toLowerCase().includes(videoSearch.toLowerCase())).map((video) => {
-                const link = videoLinks[video.index]
+                const link = videoLinks[video.index] || (video.index === 2 ? 'https://www.youtube.com/playlist?list=PLj3D2mqzSts23TUxXwS8fj81C_mVQUHuR' : '')
                 return (
                   <article className={`video-card video-unit-${video.index + 1}`} key={video.name}>
                     <div className={`video-thumbnail unit-${video.index + 1}`}>
@@ -738,8 +738,8 @@ function App() {
                       <h2>{video.title}</h2>
                       <p>{video.index === 0 ? 'Conceptos básicos y primeros programas.' : video.index === 1 ? 'Tutoriales prácticos de algoritmos y pseudocódigo.' : 'Controles, eventos y proyectos en Visual Basic.'}</p>
                     </div>
-                    <div className="video-actions">
-                      {link ? <a href={link} target="_blank" rel="noreferrer">VER</a> : <span>PRÓXIMAMENTE</span>}
+                    <div className="video-actions video-actions-with-url">
+                      {link ? <><a href={link} target="_blank" rel="noreferrer">VER</a><a className="video-url-link" href={link} target="_blank" rel="noreferrer">Abrir lista en YouTube ↗</a></> : <span>PRÓXIMAMENTE</span>}
                     </div>
                   </article>
                 )
