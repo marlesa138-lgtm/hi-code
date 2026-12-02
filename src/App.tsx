@@ -44,7 +44,7 @@ const lessons: Lesson[] = lessonTitles.map(([title, subtitle], index) => {
 function App() {
   const [tab, setTab] = useState<Tab>('home')
   const [videoLinks] = useState<[string, string, string]>(() => [
-    localStorage.getItem('video-unit-1')?.trim() || 'https://www.youtube.com/@HI-CODES',
+    'https://www.youtube.com/playlist?list=PL2Z95CSZ1N4GMwrkJUarWX6SqOyF_B84l',
     'https://www.youtube.com/playlist?list=PLAzlSdU-KYwXllXcUCW-BylQZemcDV798',
     localStorage.getItem('video-unit-3')?.trim() || 'https://www.youtube.com/playlist?list=PLj3D2mqzSts23TUxXwS8fj81C_mVQUHuR',
   ])
