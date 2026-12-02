@@ -742,8 +742,8 @@ function App() {
                       <h2>{video.title}</h2>
                       <p>{video.index === 0 ? 'Conceptos básicos y primeros programas.' : video.index === 1 ? 'Tutoriales prácticos de algoritmos y pseudocódigo.' : 'Controles, eventos y proyectos en Visual Basic.'}</p>
                     </div>
-                    <div className="video-actions video-actions-with-url">
-                      {link ? <><a href={link} target="_blank" rel="noreferrer">VER</a><a className="video-url-link" href={link} target="_blank" rel="noreferrer">{video.index === 0 ? 'Abrir canal HI-CODES ↗' : 'Abrir playlist en YouTube ↗'}</a></> : <span>PRÓXIMAMENTE</span>}
+                    <div className="video-actions">
+                      {link ? <a href={link} target="_blank" rel="noreferrer">VER</a> : <span>PRÓXIMAMENTE</span>}
                     </div>
                   </article>
                 )
