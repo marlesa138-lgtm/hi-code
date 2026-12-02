@@ -45,7 +45,7 @@ function App() {
   const [tab, setTab] = useState<Tab>('home')
   const [videoLinks] = useState<[string, string, string]>(() => [
     localStorage.getItem('video-unit-1')?.trim() || 'https://www.youtube.com/@HI-CODES',
-    localStorage.getItem('video-unit-2')?.trim() || 'https://www.youtube.com/@HI-CODES',
+    'https://www.youtube.com/playlist?list=PLAzlSdU-KYwXllXcUCW-BylQZemcDV798',
     localStorage.getItem('video-unit-3')?.trim() || 'https://www.youtube.com/playlist?list=PLj3D2mqzSts23TUxXwS8fj81C_mVQUHuR',
   ])
   const [storeCategory, setStoreCategory] = useState<'todo' | 'boosters' | 'personalization'>('todo')
@@ -727,9 +727,11 @@ function App() {
                 { name: 'Unidad 2', title: 'PSeInt', index: 1 },
                 { name: 'Unidad 3', title: 'Visual Basic', index: 2 },
               ].filter((video) => `${video.name} ${video.title}`.toLowerCase().includes(videoSearch.toLowerCase())).map((video) => {
-                const link = videoLinks[video.index] || (video.index === 2
-                  ? 'https://www.youtube.com/playlist?list=PLj3D2mqzSts23TUxXwS8fj81C_mVQUHuR'
-                  : 'https://www.youtube.com/@HI-CODES')
+                const link = videoLinks[video.index] || (video.index === 1
+                  ? 'https://www.youtube.com/playlist?list=PLAzlSdU-KYwXllXcUCW-BylQZemcDV798'
+                  : video.index === 2
+                    ? 'https://www.youtube.com/playlist?list=PLj3D2mqzSts23TUxXwS8fj81C_mVQUHuR'
+                    : 'https://www.youtube.com/@HI-CODES')
                 return (
                   <article className={`video-card video-unit-${video.index + 1}`} key={video.name}>
                     <div className={`video-thumbnail unit-${video.index + 1}`}>
@@ -741,7 +743,7 @@ function App() {
                       <p>{video.index === 0 ? 'Conceptos básicos y primeros programas.' : video.index === 1 ? 'Tutoriales prácticos de algoritmos y pseudocódigo.' : 'Controles, eventos y proyectos en Visual Basic.'}</p>
                     </div>
                     <div className="video-actions video-actions-with-url">
-                      {link ? <><a href={link} target="_blank" rel="noreferrer">VER</a><a className="video-url-link" href={link} target="_blank" rel="noreferrer">{video.index === 2 ? 'Abrir playlist en YouTube ↗' : 'Abrir canal HI-CODES ↗'}</a></> : <span>PRÓXIMAMENTE</span>}
+                      {link ? <><a href={link} target="_blank" rel="noreferrer">VER</a><a className="video-url-link" href={link} target="_blank" rel="noreferrer">{video.index === 0 ? 'Abrir canal HI-CODES ↗' : 'Abrir playlist en YouTube ↗'}</a></> : <span>PRÓXIMAMENTE</span>}
                     </div>
                   </article>
                 )
