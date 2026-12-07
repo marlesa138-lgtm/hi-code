@@ -406,6 +406,13 @@ function App() {
       localStorage.setItem('password', nextPassword)
       localStorage.setItem('session', 'active')
       localStorage.setItem('welcomeRewardClaimed', 'false')
+
+      void fetch('http://localhost:4175/api/register', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ name: nextName, lastName: nextLastName, age: nextAge, email: nextEmail, password: nextPassword }),
+      }).catch(() => undefined)
+
       setShowDiamondReward(true)
       setLoginOpen(false)
       return
